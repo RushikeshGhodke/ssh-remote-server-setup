@@ -17,18 +17,6 @@ This project covers the fundamentals of Linux server administration, focusing on
 - ✅ SSH config file setup for alias-based connection: `ssh <alias>`
 - ✅ **Stretch Goal:** Fail2ban installation and configuration
 
-## Table of Contents
-
-- [Prerequisites](#prerequisites)
-- [Server Setup](#server-setup)
-- [SSH Key Generation](#ssh-key-generation)
-- [Adding Keys to Server](#adding-keys-to-server)
-- [SSH Config Setup](#ssh-config-setup)
-- [Securing SSH](#securing-ssh)
-- [Fail2ban Configuration](#fail2ban-configuration)
-- [Verification](#verification)
-- [Troubleshooting](#troubleshooting)
-
 ## Prerequisites
 
 - AWS account (Free Tier eligible)
